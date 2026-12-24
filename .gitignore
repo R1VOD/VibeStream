@@ -1,0 +1,7 @@
+node_modules/
+dist/
+rendered-report/
+*.log
+*.zip
+*.docx
+tsconfig.tsbuildinfo
